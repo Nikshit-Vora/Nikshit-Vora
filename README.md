@@ -14,3 +14,46 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+# Hi, I'm Nikshit Vora 👋
+
+### Petroleum Engineer | Data Analytics | Data Science
+
+I'm a Petroleum Engineer with 5+ years of experience in the Oil & Gas industry, specialising in Hydrocarbon & Energy Accounting, production data management, and process optimisation.
+
+Currently, I'm expanding my knowledge in Data Science, Machine Learning, and Data Engineering.
+
+### 👨‍💻 About Me
+
+- 🎓 Petroleum Engineering graduate.
+- 💼 Experience in Oil & Gas and Hydrocarbon Accounting.
+- 📊 Interested in Data Analytics and Machine Learning.
+- 🌱 Currently learning Python, SQL, Statistics, and Machine Learning.
+- 🚀 Building practical projects to strengthen my technical skills.
+
+### 🛠️ Technical Skills
+
+- **Programming:** Python, SQL, PL/SQL
+- **Data Analysis:** Pandas, NumPy, Power BI, Spotfire
+- **Visualisation:** Matplotlib
+- **Database:** Oracle SQL
+- **Domain:** Hydrocarbon Accounting, Energy Components
+
+### 📚 Currently Learning
+
+- Statistics and Probability
+- Linear Algebra and Calculus
+- Exploratory Data Analysis
+- Machine Learning
+- Data Engineering
+
+### 📂 My Projects
+
+- Python Tutorials
+- NumPy Practice
+- Pandas Practice
+
+### 🤝 Connect With Me
+
+- LinkedIn: [My LinkedIn](ADD_YOUR_LINKEDIN_URL)
+- GitHub: [My GitHub](https://github.com/Nikshit-Vora)
