@@ -96,7 +96,7 @@ I don't believe learning is about knowing everything. It's about staying curious
 
 ---
 
-## 📂 Featured Projects
+## 📂 Learning Tutorials
 
 | Project | Description |
 |---|---|
