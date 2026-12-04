@@ -1,7 +1,7 @@
 
 <h1 align="center">Hi 👋, I'm Nikshit Vora</h1>
 
-<h3 align="center">Petroleum Engineer | Data Analytics | Data Science | Machine Learning</h3>
+<h3 align="center">Petroleum Engineer | Shell | Data Science | Machine Learning</h3>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=21&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+Profile!;Exploring+Data+Science+%26+Machine+Learning;Turning+Data+into+Insights;Always+Learning+Something+New!" alt="Typing SVG" />
